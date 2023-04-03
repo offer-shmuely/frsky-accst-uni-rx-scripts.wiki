@@ -1,6 +1,8 @@
-# Converting RX to UNI firmware
+# frsky ACCST UNI RX scripts
 
 
+
+### Converting RX to UNI firmware
 
 * Flash the new software
 * bind it to the Tx
