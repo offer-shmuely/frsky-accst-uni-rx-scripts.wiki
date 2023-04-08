@@ -1,7 +1,4 @@
-# Frsky ACCST UNI RX scripts
-
-
-### Here are the basic steps for UNI install:
+# Here are the basic steps for UNI install:
 1. Down load the correct files for your receiver.
 2. Install them like a normal FrSky firmware update. (whatever method you prefer.)
 3. Bind the receiver to the transmitter. (You will not have any control over servos until the receiver is activated, see next steps.)
